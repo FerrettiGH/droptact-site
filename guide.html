@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Инструкция по работе с DropTact</title>
+  <meta name="description" content="Запуск DropTact 1.3.2 RC4 B+ на Windows x64, работа с файлами, форматы и поддержка FerrettiGH.">
+  <meta name="author" content="FerrettiGH">
+  <meta name="theme-color" content="#10121b">
+  <link rel="canonical" href="https://ferrettigh.github.io/droptact-site/guide.html">
+  <link rel="alternate" hreflang="ru" href="https://ferrettigh.github.io/droptact-site/guide.html">
+  <link rel="alternate" hreflang="en" href="https://ferrettigh.github.io/droptact-site/guide.en.html">
+  <link rel="icon" href="assets/droptact.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DropTact">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:url" content="https://ferrettigh.github.io/droptact-site/guide.html">
+  <meta property="og:title" content="Инструкция по работе с DropTact">
+  <meta property="og:description" content="Запуск DropTact 1.3.2 RC4 B+ на Windows x64, работа с файлами, форматы и поддержка FerrettiGH.">
+  <meta property="og:image" content="https://ferrettigh.github.io/droptact-site/assets/droptact-share-ru.png">
+  <meta property="og:image:alt" content="DropTact · Перетащи файл. Получи результат.">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+  <header class="header"><div class="wrap bar"><a class="brand" href="index.html"><img src="assets/droptact.png" alt="" width="33" height="33">DropTact</a><div class="guide-nav"><a href="index.html">На главную</a><a class="language" href="guide.en.html" lang="en" hreflang="en">English</a></div></div></header>
+  <main class="wrap guide">
+    <h1>Инструкция DropTact</h1>
+    <section id="start"><h2>Запуск на Windows x64</h2><p><strong>DropTact 1.3.2 RC4 B+ проходит проверку.</strong> Публичная загрузка пока недоступна. Ниже описан запуск сборки для Windows.</p><p>Распакуй весь ZIP в отдельную папку. Оставь папки _internal и ffmpeg рядом с DropTact.exe и запусти приложение.</p><p>Для запуска нужен <a href="https://learn.microsoft.com/ru-ru/cpp/windows/latest-supported-vc-redist/">Microsoft Visual C++ Redistributable x64</a>. Наличие библиотек можно проверить через Check-VC-Runtime.cmd. Python и FFmpeg уже в архиве.</p><p>Если найден профиль предыдущей версии, при первом запуске приложение копирует настройки, рецепты, полку и историю в собственный профиль. Дальше профили работают независимо.</p><p><a href="index.html#release">Статус выпуска</a></p></section>
+    <section id="images"><h2>Изображения и PDF</h2><p>Перетащи файлы на вкладку «Файлы» или нажми «Добавить». Первое поддерживаемое расширение задаёт режим. Для изображений выбери «Подготовить фото» или «Сжать», затем настрой формат, качество и пределы разрешения.</p><p>Выбери «Конспект в PDF», чтобы собрать PDF из фотографий. Проверь порядок и поворот страниц. Для двух и более готовых документов в режиме PDF выбери «Объединить PDF». Зашифрованные PDF не поддерживаются.</p></section>
+    <section id="audio"><h2>Аудио</h2><p>В комплекте доступны PCM WAV, FLAC, MP3 и Ogg Vorbis. Для AAC, M4A и Opus выбери в настройках совместимые ffmpeg и ffprobe из доверенного источника.</p><p>Добавь аудиофайлы и выбери «Конвертировать аудио». Для MP3 можно задать битрейт. Режим без потерь поддерживает совместимые PCM WAV и FLAC 16 и 24 бит.</p></section>
+    <section id="results"><h2>Полка и результаты</h2><p>Открой «Детали», чтобы посмотреть итог и открыть, скопировать или положить результат на полку. Полка хранит ссылки на исходники и результаты. Удаление записи оставляет файл на диске. Последние 20 записей доступны в «Истории». Папку результатов можно изменить в настройках.</p></section>
+    <section id="language"><h2>Язык интерфейса</h2><p>Открой «Настройки» и выбери «Русский» или English в списке «Язык / Language». Выбор применяется сразу и сохраняется. Системные окна могут использовать язык Windows.</p></section>
+    <section id="license"><h2>Лицензии</h2><p>В комплект входят <a href="https://ffmpeg.org/">FFmpeg</a> (LGPL 2.1+) и <a href="https://lame.sourceforge.io/">LAME</a> (LGPL 2+). Условия использования и лицензии см. в DROPTACT_TERMS.md и папке LICENSES.</p><p class="release-files" data-release-files hidden></p><p>Шрифт Manrope распространяется по <a href="assets/OFL-Manrope.txt">SIL Open Font License 1.1</a>.</p></section>
+    <section id="support"><h2>Поддержка</h2><p>FerrettiGH · <a href="mailto:droptact@gmail.com">droptact@gmail.com</a></p><p>Укажи версию Windows, версию DropTact и текст ошибки без личных данных.</p></section>
+  </main>
+</body>
+</html>
